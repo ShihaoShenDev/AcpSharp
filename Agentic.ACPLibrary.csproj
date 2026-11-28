@@ -5,8 +5,8 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <IsPackable>true</IsPackable>
-    <PackageId>ShihaoShen.Agentic.ACPLibrary</PackageId>
-    <VersionPrefix>0.2.0</VersionPrefix>
+    <PackageId>ShihaoShen.Acp</PackageId>
+    <VersionPrefix>0.2.1</VersionPrefix>
     <Authors>Shihao Shen</Authors>
     <Description>ACP library for .NET.</Description>
     <PackageTags>acp;agent;json-rpc;protocol;client</PackageTags>
@@ -14,8 +14,8 @@
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <NoWarn>$(NoWarn);CS1591</NoWarn>
-    <RepositoryUrl>https://github.com/AgenticDesktop/ACPLibrary</RepositoryUrl>
-    <PackageProjectUrl>https://github.com/AgenticDesktop/ACPLibrary</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/ShihaoShenDev/AcpSharp</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/ShihaoShenDev/AcpSharp</PackageProjectUrl>
     <RepositoryType>git</RepositoryType>
     <!-- samples contain standalone projects; keep them out of the library's default item globs -->
     <DefaultItemExcludes>$(DefaultItemExcludes);samples\**;tests\**</DefaultItemExcludes>

@@ -10,7 +10,7 @@ Supports both sides of the protocol over stdio using JSON-RPC:
 
 ## Get the Library
 
-This library is available on [NuGet.org](https://www.nuget.org/packages/ShihaoShen.Agentic.ACPLibrary/) and [GitHub Packages](https://github.com/AgenticDesktop/ACPLibrary/pkgs/nuget/ShihaoShen.Agentic.ACPLibrary).
+This library is available on [NuGet.org](https://www.nuget.org/packages/ShihaoShen.Acp/) and [GitHub Packages](https://github.com/ShihaoShenDev/AcpSharp/pkgs/nuget/ShihaoShen.Acp).
 
 ## Quick Start (Client)
 

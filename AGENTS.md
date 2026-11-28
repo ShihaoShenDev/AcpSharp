@@ -14,7 +14,7 @@ dotnet pack Agentic.ACPLibrary.csproj -c Release -o ./nupkg
 
 ## Public API Compatibility
 
-This repository is a public NuGet library (`ShihaoShen.Agentic.ACPLibrary`).
+This repository is a public NuGet library (`ShihaoShen.Acp`).
 Changes to public types, members, or signatures are breaking changes for
 downstream consumers. Preserve backward compatibility unless a major version
 bump is explicitly planned.
@@ -45,7 +45,7 @@ Packages are published to **two** registries:
 | Registry | Source URL | Authentication |
 |---|---|---|
 | NuGet.org | `https://api.nuget.org/v3/index.json` | `NuGet/login@v1` (OIDC, user from `vars.NUGET_USER`) |
-| GitHub Packages | `https://nuget.pkg.github.com/AgenticDesktop/index.json` | PAT via `secrets.BOT_TOKEN` |
+| GitHub Packages | `https://nuget.pkg.github.com/ShihaoShenDev/index.json` | PAT via `secrets.BOT_TOKEN` |
 
 ### Local vs CI Pack Commands
 
