@@ -1,4 +1,9 @@
-# Agentic.ACPLibrary
+# ShihaoShen.Acp
+
+> [!IMPORTANT]
+> We are rebranding this package. For personal reason, this process may be slow.
+> 
+> Agentic.ACPLibrary ([ShihaoShen.Agentic.ACPLibrary](https://www.nuget.org/packages/ShihaoShen.Agentic.ACPLibrary/)) is the original name of this package.
 
 A .NET library for the [Agent Client Protocol (ACP)](https://agentclientprotocol.com/).
 Supports both sides of the protocol over stdio using JSON-RPC:
